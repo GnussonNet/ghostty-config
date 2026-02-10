@@ -1,5 +1,6 @@
 theme = dark:Nvim Dark,light:Nvim Light
 font-family = "Hack Nerd Font Mono Regular"
+font-size = 10.5
 
 background-opacity = 1
 # background-opacity = 0.8
@@ -8,6 +9,6 @@ background = #0D1117
 
 macos-non-native-fullscreen = visible-menu
 # macos-titlebar-style=hidden
-window-decoration = none
+# window-decoration = none
 macos-window-shadow = false
 macos-icon = holographic
